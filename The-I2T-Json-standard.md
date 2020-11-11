@@ -2,7 +2,7 @@
 
 You can send whatever you want to our Streams Gateway, as long as you format your data according to our I2T standard. Since we provide a codebase to integrate many IoT devices (Raspberry/ESP32/XDK110 and others) running sensors with IOTA Streams, we think it is a good idea to have a unique standandard to be able to find object values using the same parsing logic. 
 
-### En example
+## An example
 
 Let's take a look at a dataset produced by the Bosch XDK110. Pay attention to the object structure.
 
@@ -21,19 +21,30 @@ or
 
 `{"sensor":"Acoustic","data":[{"mp":"0.004649"}]}`
 
-### I2T Standard Validation
+## I2T Standard Validation
 
 The Streams Gateway will validate: 
 * The existence of the first level **iot2tangle** key
 * The existence of the **sensor** key
 * The existence of the **data** key
 
-**IMPORTANt: As long as you respect these keys, you can modify our object to carry whatever your application requires.**
+**IMPORTANT: As long as you respect these keys, you can modify our object to carry whatever your application requires.**
 
-### Adapting our Standard
+## Adapting our Standard
 
 Let's start with a very basic object that will only send the value of GPS coordinates for Berlin. 
 Such an object would look like this.
 
 `{"iot2tangle":[{"sensor": "GPS","data":[{"latitude ":"52.520008"},{"longitude":"13.404954"}]}],"device": "DEVICE_ID","timestamp": "1601653408"}`
+
+Following, we will add another set of data with weather information for this location
+
+`{"iot2tangle":[
+{"sensor": "GPS","data":[{"latitude ":"52.520008"},{"longitude":"13.404954"}]}, 
+{"sensor": "weather","data":[{"wind ":"32"},{"precipitation":"5"}, {"humidity":"86"}]}
+],"device": "DEVICE_ID","timestamp": "1601653408"}`
+
+As you can see, our object is really flexible and will allow you to send any payload. 
+All you need to do is respect the keys the Gateway validates.
+
 
