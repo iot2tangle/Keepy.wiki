@@ -1,2 +1,2 @@
-* [Content Uno](https://github.com/iot2tangle/Keepy/wiki/_Sidebar/_edit)
-* [Content Dos](https://github.com/iot2tangle/Keepy/wiki/_Sidebar/_edit)
+* [The I2t Json Standard](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard)
+* [The Streams Gateway Endpoints](https://github.com/iot2tangle/Keepy/wiki/_Sidebar/_edit)
