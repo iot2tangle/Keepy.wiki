@@ -1,6 +1,7 @@
 # Understanding Keepy
 
-In order to understand how Keepy works you first need to have an idea about what the I2T Streams Gateway is and how it operates. 
+In order to understand how Keepy works you first need to have an idea about [what the I2T Json Standard is](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard) and how the Streams Gateway operates.
+ 
 The Streams Gateway acts as an entry point to the Tangle data layer, by allowing to send information to a Streams channel in an easy fashion. 
 IOTA Streams is coded in Rust a very young and promising language. However, many developers have no experience with Rust and may not want to dive into it in order to be able to use this IOTA feature to persist data over the Tangle in an immutable way.
 
@@ -11,4 +12,6 @@ So we provide a simple way to send your data to Streams. But, what about receivi
 ### I2T Streams tools
 * Streams Gateway (data publisher, returns a channel id)
 * Streams Decoder (data subscriber, requires a channel id)
+
+This wiki will walk you through all the things you need to understand in order to know what Keepy is and how you can install it.
 
