@@ -4,4 +4,36 @@ You can send whatever you want to our Streams Gateway, as long as you format you
 
 ### En example
 
-`{"iot2tangle":[{"sensor": "Environmental","data":[{"Pressure":"102033"},{"Temp":"26160"},{"Humidity":"33"}]},{"sensor":"Accel","data":[{"x":"9"},{"y":"12"},{"z":"1009"}]},{"sensor":"Gyroscope","data":[{"x":"122"},{"y":"1708"},{"z":"5246"}]},{"sensor":"Inertial","data":[{"x":"183"},{"y":"122"},{"z":"-915"}]},{"sensor":"Light","data":[{"milliLux":"192960"}]},{"sensor":"Magnetometer","data":[{"x":"-59"},{"y":"3"},{"z":"7"}]},{"sensor":"Acoustic","data":[{"mp":"0.004649"}]} ],"device": "carpi","timestamp": "1601653408"}`
+Let's take a look at a dataset produced by the Bosch XDK110. Pay attention to the object structure.
+
+`
+{"iot2tangle":[{"sensor": "Environmental","data":[{"Pressure":"102033"},{"Temp":"26160"},{"Humidity":"33"}]},{"sensor":"Accel","data":[{"x":"9"},{"y":"12"},{"z":"1009"}]},{"sensor":"Gyroscope","data":[{"x":"122"},{"y":"1708"},{"z":"5246"}]},{"sensor":"Inertial","data":[{"x":"183"},{"y":"122"},{"z":"-915"}]},{"sensor":"Light","data":[{"milliLux":"192960"}]},{"sensor":"Magnetometer","data":[{"x":"-59"},{"y":"3"},{"z":"7"}]},{"sensor":"Acoustic","data":[{"mp":"0.004649"}]} ],"device": "carpi","timestamp": "1601653408"}`
+
+First, note how your data is wrapped.
+
+`{"iot2tangle":[ ... Your data goes Here ... ],"device": "DEVICE_ID","timestamp": "1601653408"}`
+
+Next, see each sensor information and how is organized
+
+`{"sensor": "Environmental","data":[{"Pressure":"102033"},{"Temp":"26160"},{"Humidity":"33"}]}`
+
+or 
+
+`{"sensor":"Acoustic","data":[{"mp":"0.004649"}]}`
+
+### I2T Standard Validation
+
+The Streams Gateway will validate: 
+* The existence of the first level **iot2tangle** key
+* The existence of the **sensor** key
+* The existence of the **data** key
+
+**IMPORTANt: As long as you respect these keys, you can modify our object to carry whatever your application requires.**
+
+### Adapting our Standard
+
+Let's start with a very basic object that will only send the value of GPS coordinates for Berlin. 
+Such an object would look like this.
+
+`{"iot2tangle":[{"sensor": "GPS","data":[{"latitude ":"52.520008"},{"longitude":"13.404954"}]}],"device": "DEVICE_ID","timestamp": "1601653408"}`
+
