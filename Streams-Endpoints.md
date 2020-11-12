@@ -3,10 +3,10 @@
 Now that we understand how the I2T Json Standard is built, we will see how we can use it on each of the endpoints that the Streams Gateway mounts.
 Before we start, let's get to quickly list them
 
-* ***http://YOUR_GATEWAY_IP:8080/sensor_data*** (receives a valid I2T Json via POST and sends it to the Tangle)
-* ***http://YOUR_GATEWAY_IP:8080/bundle_data*** (receives a bundle of valid I2T Json via POST and sends it to the Tangle)
-* ***http://YOUR_GATEWAY_IP:8080/switch_channel*** (receives a whitelisted DEVICE_ID and starts a new channel)
-* ***http://YOUR_GATEWAY_IP:8080/current_channel*** (returns the current Channel id the data is being sent to)
+* **http://YOUR_GATEWAY_IP:8080/sensor_data** (receives a valid I2T Json via POST and sends it to the Tangle)
+* **http://YOUR_GATEWAY_IP:8080/bundle_data** (receives a bundle of valid I2T Json via POST and sends it to the Tangle)
+* **http://YOUR_GATEWAY_IP:8080/switch_channel** (receives a whitelisted DEVICE_ID and starts a new channel)
+* **http://YOUR_GATEWAY_IP:8080/current_channel** (returns the current Channel id the data is being sent to)
 
 ## Payloads and Proof of Work
 
