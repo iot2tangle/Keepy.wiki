@@ -118,3 +118,5 @@ Note: If the "timestamp" value is set to 0 a new timestamp will be added by the 
 }'`
                   
 **REMEMBER:** The device will be authenticated through the "device" field in the request (in this case we left the default DEVICE_ID_1). This has to match with the ID that was set as device_name in the config.json on the Gateway (see Configuration section above)!  
+
+[**Now that we learned how to send data, let us review how we can get it back from Streams Channels**](https://github.com/iot2tangle/Keepy/wiki/Installing-the-Streams-Decoder)
