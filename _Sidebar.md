@@ -9,4 +9,5 @@ Contents
 * [Installing the Streams Decoder](https://github.com/iot2tangle/Keepy/wiki/Installing-the-Streams-Decoder)
 * [Streams Limitations](https://github.com/iot2tangle/Keepy/wiki/Streams-Limitations)
 * [Understanding Keepy](https://github.com/iot2tangle/Keepy/wiki/Understanding-Keepy)
+* [Installing Keepy](https://github.com/iot2tangle/Keepy/wiki/Installing-Keepy)
 
