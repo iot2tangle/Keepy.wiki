@@ -19,7 +19,7 @@ When you point your Streams Decoder to a channel id you get access to all the me
 
 As we write this, Streams is not stateful, meaning that you can not reconnect to a channel by using the same seed to continue sending data under the same channel id. You can switch channels, as we learned on the [Streams Endpoints](https://github.com/iot2tangle/Keepy/wiki/Streams-Endpoints) page, but you do not have a mean to track where the messages you sent to different channels are.
 
-[**Now that we understand some of these limitations, we will be able to understand better why we created Keepy.**](https://github.com/iot2tangle/Keepy/wiki/Understanding-Keepy)
+[**Now that we know about some of these limitations, we will be able to understand better why we created Keepy.**](https://github.com/iot2tangle/Keepy/wiki/Understanding-Keepy)
 
 
 
