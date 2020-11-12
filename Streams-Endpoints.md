@@ -6,6 +6,10 @@ Before continuing, let us list them first:
 * **http://YOUR_GATEWAY_IP:8080/switch_channel** (receives a whitelisted DEVICE_ID and starts a new channel)
 * **http://YOUR_GATEWAY_IP:8080/current_channel** (returns the current Channel id the data is being sent to)
 
+Take a look to the following flow chart to understand how our solutions work
+
+![IOT2TANGLE Flow](https://iot2tangle.io/assets/screenshots/I2TBaseFlow.png)
+
 ## Payloads and Proof of Work
 
 Since Streams is a Level 2 protocol that uses IOTA zero value transactions to carry the data it sends, every time you issue a payload to the Gateway a proof of work will need to be performed on the full node used by the Gateway. Depending on the full node’s processing capabilities this might take up to a few seconds of PoW processing and limits the ability to send data in short intervals
