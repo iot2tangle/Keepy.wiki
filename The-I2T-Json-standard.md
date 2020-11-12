@@ -1,5 +1,3 @@
-# The I2T Data standard
-
 You can send whatever you want to our Streams Gateway, as long as you format your data according to our I2T standard. Since we provide a codebase to integrate many IoT devices (Raspberry/ESP32/XDK110 and others) running sensors with IOTA Streams, we think it is a good idea to have a unique standandard to be able to find object values using the same parsing logic. 
 
 ## An example
