@@ -64,3 +64,4 @@ Test it with:
 {"device": "Your_Whitelisted_Device_Id"}' 
 `
 
+[**Next, we will learn how to install the Streams Gateway to test what we covered here**](https://github.com/iot2tangle/Keepy/wiki/Installing-the-HTTP-Streams-Gateway)
