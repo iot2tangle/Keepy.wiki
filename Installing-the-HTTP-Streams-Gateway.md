@@ -1,4 +1,6 @@
-Now that we understand what the I2T Standard is and went through the different endpoints that the Streams Gateway mounts, we will learn how to install the IOT2TANGLE HTTP Streams Gateway
+Now that we understand what the I2T Standard is and went through the different endpoints that the Streams Gateway mounts, we will learn how to install the IOT2TANGLE HTTP Streams Gateway.
+
+Before we start, keep in mind that your Gateway can be installed on your local computer, a Raspberry Pi or a VPS.
 
 ## Preparation
 Install Rust if you don't have it already, find the instructions here https://www.rust-lang.org/tools/install
