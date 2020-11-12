@@ -1,1 +1,0 @@
-![IOT2TANGLE ](https://hackathon.iot2tangle.io/images/IOT2TANGLE-negro-cyan.png)
