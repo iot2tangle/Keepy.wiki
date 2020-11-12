@@ -1,6 +1,6 @@
-Now that we understand what the I2T Standard is and went through the different endpoints that the Streams Gateway mounts, we will learn how to install the IOT2TANGLE HTTP Streams Gateway.
+Now that we understand what the I2T Standard is and that we have gone through the different endpoints that the Streams Gateway mounts, we will learn how to install the IOT2TANGLE HTTP Streams Gateway.
 
-Before we start, keep in mind that your Gateway can be installed on your local computer, a Raspberry Pi or a VPS.
+Before we get started, keep in mind that your Gateway can be installed on your local computer, a Raspberry Pi or a VPS.
 
 ## Preparation
 Install Rust if you don't have it already, find the instructions here https://www.rust-lang.org/tools/install
@@ -29,8 +29,8 @@ sudo apt update && apt install build-essential pkg-config libssl-dev
   
 ### Configure the streams-gateway:  
 
-The **config.json** file is where you will allow access to the IoT Devices you want to send data to the Gateway.
-Keep in mind that the Device ID you define here needs to match what you defined on the devices config files, otherwise the Gateway will reject the POST requests received, returning an "Unauthorized Device" message.
+The **config.json** file is where you specify which IoT Devices are allowed to send data to the Gateway.
+Keep in mind that the specified Device IDs here need to match what is defined in the devices’ config file, otherwise the Gateway will reject the POST requests received, returning an "Unauthorized Device" message.
 
 ```
 nano config.json`  
@@ -68,7 +68,7 @@ The Output will be something like this:
 ## Test your Gateway
 
 Before you have your IoT Device sending data to the Gateway, run a test with Postman or cURL to be sure that the Gateway is working.
-Let's use cURL to test different endpoints
+Let us use cURL to test different endpoints
 
 ### POST /sensor_data  
 `  
@@ -103,7 +103,7 @@ curl --location --request POST '127.0.0.1:8080/sensor_data'
     "timestamp": 1558511111  
 }'  
 `  
-Note: If the "timestamp" value is set to 0 a new timestamp will be added by the realy server before the data is published to the Tangle.
+Note: If the "timestamp" value is set to 0 a new timestamp will be added by the relay server before the data is published to the Tangle.
   
 ### POST /switch_channel
 `curl --location --request POST '127.0.0.1:8080/switch_channel'   
@@ -117,4 +117,4 @@ Note: If the "timestamp" value is set to 0 a new timestamp will be added by the 
     "device": "DEVICE_ID_1"
 }'`
                   
-**REMEMBER:** The device will be authenticated through the "device" field in the request (in this case we left the default DEVICE_ID_1). This has to match what was set as device_name in the config.json on the Gateway (see Configuration section above)!  
+**REMEMBER:** The device will be authenticated through the "device" field in the request (in this case we left the default DEVICE_ID_1). This has to match with the ID that was set as device_name in the config.json on the Gateway (see Configuration section above)!  
