@@ -4,7 +4,7 @@ Keepy is an extremely simple application built with Nodejs and MySQL. It is purp
 
 * Allow granular reads by creating bundles of data
 * Provide an endpoint with data sent to Streams that allows for filtering (you could retrieve just the last message sent to a channel)
-* Improve the user experience by serving datasets from SQL
+* Improve the user experience by serving datasets from MySQL
 * Keep track of messages/channel ids (you can spread messages over several channels and always have a reference to where a message can be found)
 * Allow data verification by asking the channel if the data stored on a local database (MySQL) is consistent with what is on the ledger 
 
