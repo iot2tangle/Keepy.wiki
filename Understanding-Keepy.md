@@ -4,6 +4,8 @@ Observe the following diagram to understand Keepy's role. Pay attention to the n
 
 ![Keepy Flow](https://iot2tangle.io/assets/screenshots/KeepyFlow.png)
 
+[View full image](https://iot2tangle.io/assets/screenshots/KeepyFlow.png)
+
 ## In a nutshell, Keepy will help with the following
 
 * Allow granular reads by creating bundles of data
