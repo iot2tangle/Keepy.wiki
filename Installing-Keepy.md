@@ -1,10 +1,10 @@
-Keepy is a Nodejs application using Express to mount endpoints and MySQL as a database. Take a look at the code and pay special attention to the **routes.js** file, where most of the application logic is. You will see that no ORM is used, which will probably be the subject to criticism on behalf of many developers. Keep(y) in mind that this is a tool designed for IoT developers, and that -usually- they are not that used to backend development. 
+Keepy is a Nodejs application that uses Express to mount endpoints and MySQL as a database. Have a look at the code and pay special attention to the **routes.js** file, it contains most of the application logic. You will see that no ORM is used, which will probably be the subject to criticism on behalf of many developers. Keep(y) in mind that this is a tool designed for IoT developers, and that -usually- they are not that used to backend development. 
 
 Keepy is named after "Gate Keeper" and the [KISS Principle](https://en.wikipedia.org/wiki/KISS_principle). That should tell you something.
 
 ## Preparing the system
 
-You can run Keepy on any OS that can handle Nodejs and Mysql. This guide assumes you are on a fresh VPS, so you will need to install Git, Nodejs, NPM, and Mysql. Feel free to skip those you know are already installed on your system.
+You can run Keepy on any OS that can handle Nodejs and Mysql. This guide assumes you are on a fresh VPS, so you will need to install Git, Nodejs, NPM, and Mysql. Feel free to skip the ones that are already installed on your system.
 
 ```
 sudo apt update
@@ -12,13 +12,13 @@ sudo apt install git nodejs npm mysql-server
 ```
 
 Next, we will secure our Mysql Server. Here you will be able to define your user password, which will be needed later.
-You should answer "Yes" to most of the questions the script will do in order to get a secure/clean Mysql Server.
+You should answer "Yes" to most of the questions asked by the script to get a secure/clean Mysql Server.
 
 ```
 sudo mysql_secure_installation
 ```
 
-By default, Keepy runs on the port 3002. We found that some Raspberries do not have that port available, so if you are going to be using the default port you may want to be sure it is open. Install **ufw**, enable it and allow traffic on the port 3002.
+By default, Keepy runs on the port 3002. We found that some Raspberries do not have that port available, so if you are going to be using the default port you may want to make sure it is open. Install **ufw**, enable it and allow traffic on port 3002.
 If you are installing Keepy on a VPS, this step is not needed.
 
 ```
@@ -36,7 +36,7 @@ git clone https://github.com/iot2tangle/Keepy.git
 ```
 
 Head to the Keepy directory and edit the **_keepy.sql_** file to setup your mysql user and password.
-By default the user is **keepy** but you can change that.
+By default, the user is **keepy** but you can change this.
 
 ```
 CREATE USER 'keepy'@'localhost' IDENTIFIED BY 'your_password';
@@ -124,6 +124,6 @@ Returns the last message saved to the database.
 
 ## Tweak it!
 
-Keepy has been coded in an as easy as possible fashion to perform a very specific task. We were going to code it in Rust, but instead went with Nodejs to allow users to easily adapt it to their needs.
+Keepy has been coded in an as easy as possible fashion to perform a very specific task. Initially, our intention was to code it in Rust but instead, we went with Nodejs to allow users to easily adapt it to their needs.
 
 Have fun!
