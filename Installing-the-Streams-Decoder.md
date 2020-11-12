@@ -17,7 +17,7 @@ Edit the config.json file to configure the decoder-
 nano config.json`  
 ```
 
-We assume you are running the decoder on the same machine that runs the Gateway. If this is not the case, you will have to change the ***endpoint*** to match the machine IP. Additionally, we provide a Full Node so we can query the data that we are trying to retrieve from a channel. 
+We provide a Full Node so we can query the data that we are trying to retrieve from a channel. 
 
 ```
 {
