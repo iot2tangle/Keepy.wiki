@@ -1,4 +1,4 @@
-In order to understand how Keepy works you first need to have an idea about [what the I2T Json Standard is](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard) and how the Streams Gateway operates.
+In order to understand how Keepy works you first need to have an idea about [what the I2T Json Standard is](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard) and how the [Streams Gateway](https://github.com/iot2tangle/Keepy/wiki/Streams-Endpoints) operates.
  
 The Streams Gateway acts as an entry point to the Tangle data layer, by allowing to send information to a Streams channel in an easy fashion. 
 IOTA Streams is coded in Rust a very young and promising language. However, many developers have no experience with Rust and may not want to dive into it in order to be able to use this IOTA feature to persist data over the Tangle in an immutable way.
