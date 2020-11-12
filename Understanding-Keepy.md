@@ -1,5 +1,9 @@
 Keepy is an extremely simple application built with Nodejs and MySQL. It is purposely kept simple to illustrate how some of the Streams limitations can be solved by an external application and to demonstrate how you can develop your own scalable IoT solutions while having peace of mind that no data will be lost. We strongly believe that Streams is intended to work as the backbone for IoT distributed data, while some minor tasks to enhance the UX and development of real-world solutions need to be added as part of those solutions.
 
+Observe the following diagram to understand Keepy's role. Pay attention to the numbers, they will guide you through the flow.
+
+![Keepy Flow](https://iot2tangle.io/assets/screenshots/KeepyFlow.png)
+
 ## In a nutshell, Keepy will help with the following
 
 * Allow granular reads by creating bundles of data
