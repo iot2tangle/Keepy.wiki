@@ -45,4 +45,4 @@ Following, we will add another set of data with weather information for this loc
 As you can see, our object is really flexible and will allow you to send any payload. 
 All you need to do is respect the keys the Gateway validates.
 
-Now that we understand the I2T Standard, [we will learn about the Gateway endpoints](https://github.com/iot2tangle/Keepy/wiki/Streams-Endpoints)
+[**Next, we will learn about the Streams Gateway endpoints**](https://github.com/iot2tangle/Keepy/wiki/Streams-Endpoints)
