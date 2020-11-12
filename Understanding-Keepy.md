@@ -1,18 +1,18 @@
-Keepy is an extremely simple application built with Nodejs and MySQL. It is made simple to illustrate how some of the Streams limitations can be solved by an external application that can take charge of some of the things needed to develop IoT solutions. We strongly believe that Streams is intended to work as the backbone for IoT distributed data, while some minor tasks to enhance the development of real-case solutions need to be added as part of those solutions.
+Keepy is an extremely simple application built with Nodejs and MySQL. It is purposely kept simple to illustrate how some of the Streams limitations can be solved by an external application and to demonstrate how you can develop your own scalable IoT solutions while having peace of mind that no data will be lost. We strongly believe that Streams is intended to work as the backbone for IoT distributed data, while some minor tasks to enhance the development of real-case solutions need to be added as part of those solutions.
 
 ## In a nutshell, Keepy will help with the following
 
 * Allow granular reads by creating bundles of data
-* Provide an endpoint with data sent to Streams that allows filtering (you can get only the last message sent to a channel)
+* Provide an endpoint with data sent to Streams that allows for filtering (you could retrieve just the last message sent to a channel)
 * Improve the user experience by serving datasets from SQL
 * Keep track of messages/channel ids (you can spread messages over several channels and always have a reference to where a message can be found)
 * Allow data verification by asking the channel if the data stored on a local database (MySQL) is consistent with what is on the ledger 
 
-**Now, let's see why we need Keepy**
+**Now, let us review why we need Keepy**
 
-Until here, we were working with a scheme in which IoT devices sent datasets following the I2T Json Standard to the Streams Gateway and could access all the datasets on a channel by using the Streams Decoder. 
+Until this point, we have been working in the context of IoT devices sending datasets following the I2T Json Standard to the Streams Gateway and how they can access all the datasets on a channel by using the Streams Decoder.
 
-Let's get back to our GPS example to see how this work.
+Let us get back to our GPS example to see how this work.
 
 ## Real-world scenario without Keepy
 
@@ -36,8 +36,8 @@ Additionally, our application must allow a third party to access the last datase
 
 ## Application results
 
-* Data sent every 3 seconds can not be published to Streams (PoW per Tx will take from 3 to 5 seconds)
-* The Third Party using the decoder will access the complete chain of messages on the channel and apply post-filtering to get the last
+* Data sent every 3 seconds cannot be published to Streams (PoW per Tx will take from 3 to 5 seconds)
+* The Third Party using the decoder will access the complete chain of messages on the channel and apply post-filtering to get the last one
 * If at any point the data producer starts sending payloads to a different channel, there is no way to know where each message was published
 
 In short, this Pure-Streams solution will not work. Here is where Keepy steps in.
@@ -51,7 +51,7 @@ In short, this Pure-Streams solution will not work. Here is where Keepy steps in
 * Keepy will always store the pair dataset-channelId
 * Keepy will allow querying an endpoint for the last dataset
 
-Now let's review the same app flow with Keepy
+Now let us review the same app flow with Keepy
 
 ## Real-world scenario with Keepy
 
@@ -79,9 +79,9 @@ Now let's review the same app flow with Keepy
 
 ## Should I use Keepy?
 
-Keepy is just an example to show how IOTA Streams can be combined with external software to cope with some regular issues while developing responsive IoT applications. We did not develop Keepy as the de facto solution to deal with these cases. Instead, Keepy can be thought of as an educational piece of software to illustrate how anyone can easily set up a Keepy-like system using any programming language and database engine.
+Keepy is just an example to show how IOTA Streams can be combined with external software to cope with some of the limitations while developing responsive IoT applications. We did not develop Keepy as the de facto solution to deal with these cases. Instead, Keepy can be thought of as an educational piece of software to illustrate how anyone can easily set up a Keepy-like system using any programming language and database engine.
 
-If your IoT application requires this sort of functionality, feel free to change Keepy code, improve it or just use it as a base idea to code from scratch your own tailored solution.    
+If your IoT application requires this sort of functionality, feel free to change Keepy code, improve it, or just use it as a base idea to code your own tailored solution from scratch.    
 
 [**Now that you know what Keepy is, let's install it!**](https://github.com/iot2tangle/Keepy/wiki/Installing-Keepy)
 
