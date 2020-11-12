@@ -1,5 +1,3 @@
-# Streams Gateway Endpoints
-
 Now that we understand how the I2T Json Standard is built, we will see how we can use it on each of the endpoints that the Streams Gateway mounts.
 Before we start, let's get to quickly list them
 
