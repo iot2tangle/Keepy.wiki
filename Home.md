@@ -8,3 +8,5 @@ IOT2TANGLE's main goal is to provide solutions that allow the usage of this key 
 So we provide a simple way to send your data to Streams. But, what about receiving that data? IOTA Streams is all about authors and subscribers, so to allow easy access to the information sent is crucial. For this, we created our **Streams Decoder**, a Rust application that will require you to specify the channel id that points to the data you want and return the messages sent there.
 
 Since Keepy is a middleware operating between your IoT devices and the Streams Gateway, we will go through the fundamentals to provide the reader with a comprehensive understanding of why Keepy is needed and how it works.
+
+[Lt's start by learning what the I2T Json Standard is](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard)
