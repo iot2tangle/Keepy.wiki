@@ -1,4 +1,4 @@
-Keepy is an extremely simple application built with Nodejs and MySQL. It is purposely kept simple to illustrate how some of the Streams limitations can be solved by an external application and to demonstrate how you can develop your own scalable IoT solutions while having peace of mind that no data will be lost. We strongly believe that Streams is intended to work as the backbone for IoT distributed data, while some minor tasks to enhance the development of real-case solutions need to be added as part of those solutions.
+Keepy is an extremely simple application built with Nodejs and MySQL. It is purposely kept simple to illustrate how some of the Streams limitations can be solved by an external application and to demonstrate how you can develop your own scalable IoT solutions while having peace of mind that no data will be lost. We strongly believe that Streams is intended to work as the backbone for IoT distributed data, while some minor tasks to enhance the UX and development of real-world solutions need to be added as part of those solutions.
 
 ## In a nutshell, Keepy will help with the following
 
