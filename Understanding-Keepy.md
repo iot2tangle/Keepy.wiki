@@ -83,4 +83,6 @@ Keepy is just an example to show how IOTA Streams can be combined with external 
 
 If your IoT application requires this sort of functionality, feel free to change Keepy code, improve it or just use it as a base idea to code from scratch your own tailored solution.    
 
+[**Now that you know what Keepy is, let's install it!**](https://github.com/iot2tangle/Keepy/wiki/Installing-Keepy)
+
   
