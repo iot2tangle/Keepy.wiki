@@ -9,4 +9,4 @@ So we provide a simple way to send your data to Streams. But, what about receivi
 
 Since Keepy is a middleware operating between your IoT devices and the Streams Gateway, we will go through the fundamentals to provide the reader with a comprehensive understanding of why Keepy is needed and how it works.
 
-[Lt's start by learning what the I2T Json Standard is](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard)
+[**Let's start by learning what the I2T Json Standard is**](https://github.com/iot2tangle/Keepy/wiki/The-I2T-Json-standard)
