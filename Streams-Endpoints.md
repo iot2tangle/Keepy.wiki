@@ -58,14 +58,12 @@ Issue this command to test it:
 {"device": "Your_Whitelisted_Device_Id"}' 
 `
 
-### POST /current_channel
+### GET /current_channel
 
 Knowing your active channel id at any time may be important to your applications. This endpoint will return the channel id to which the Gateway is currently sending messages.
 
 Test it with:
 
-`curl --location --request POST 'YOUR_GATEWAY_IP:8080/current_channel' --header 'Content-Type: application/json' --data-raw '
-{"device": "Your_Whitelisted_Device_Id"}' 
-`
+`curl --location --request GET 'YOUR_GATEWAY_IP:8080/?carpi'  `
 
 [**Next, we will learn how to install the Streams Gateway to test what we have covered so far**](https://github.com/iot2tangle/Keepy/wiki/Installing-the-HTTP-Streams-Gateway)
